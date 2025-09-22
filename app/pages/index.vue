@@ -175,9 +175,13 @@
               and reliability in every batch.
             </p>
           </div>
-
+          
         </div>
       </div>
+
+      <section class="bg-meivita-green-light pb-32">
+        <KlaviyoNewsletter />
+      </section>
     </div>
   </div>
 </template>

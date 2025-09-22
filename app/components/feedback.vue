@@ -15,7 +15,7 @@
           <div class="relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
             <img 
               :src="image.src" 
-              :alt="image.alt" 
+              :alt="image.alt"
               class="w-full h-80 object-cover hover:scale-105 transition-transform duration-300"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>

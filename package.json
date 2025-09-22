@@ -26,7 +26,8 @@
     "graphql-tag": "^2.12.6",
     "gsap": "^3.12.7",
     "pinia": "^2.3.0",
-    "pinia-plugin-persistedstate": "^4.2.0"
+    "pinia-plugin-persistedstate": "^4.2.0",
+    "vue3-tel-input": "^1.0.4"
   },
   "devDependencies": {
     "@graphql-codegen/cli": "^5.0.3",
